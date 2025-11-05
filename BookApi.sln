@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 25.0.1706.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookApi", "BookApi\BookApi.csproj", "{7DD02CDD-F9E1-4750-8433-37B93B6F0558}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7DD02CDD-F9E1-4750-8433-37B93B6F0558}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7DD02CDD-F9E1-4750-8433-37B93B6F0558}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7DD02CDD-F9E1-4750-8433-37B93B6F0558}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7DD02CDD-F9E1-4750-8433-37B93B6F0558}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9D62316E-93A3-4086-AF3D-1DA7441CC624}
+	EndGlobalSection
+EndGlobal
